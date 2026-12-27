@@ -41,3 +41,16 @@ sequenceDiagram
 ## 3. Stateless Timestamp-Driven Order Simulator
 
 Instead of background workers (which drift or die on serverless platforms), `computeOrderStatus(placedAt, cancelledAt, now)` calculates `PLACED → ACCEPTED → PREPARING → OUT_FOR_DELIVERY → DELIVERED` deterministically from elapsed seconds since `placed_at`. `/api/orders/[id]/stream` pushes live transitions to the UI via Server-Sent Events (SSE).
+
+## 4. Data Model (PostgreSQL / Drizzle)
+
+- `users` & `api_tokens` — per-user profile (`diet`, `allergens`, `city`, `lat/lng`, `default_budget`) and SHA-256 hashed bearer tokens.
+- `restaurants` & `dishes` — seeded from dataset (`R001`–`R120`, `D0001`–`D3000`).
+- `cart_items` & `order_confirmations` — single-restaurant user cart and single-use `conf_...` tokens bound to `cart_hash` + TTL.
+- `orders`, `guardrail_events`, `group_orders`, `group_order_items` — immutable order snapshots, security audit log, and shared group carts.
+
+## 5. Key Trade-offs
+
+- **Stateless Streamable HTTP `/mcp` vs. Stateful Express SSE:** Stateless `WebStandardStreamableHTTPServerTransport` runs cleanly on Vercel serverless without sticky sessions, at the cost of per-request token lookup.
+- **Timestamp-driven order simulator vs. background cron:** Zero worker infrastructure or drift on serverless, while still supporting instant `cancelled_at` overrides.
+- **Code-level guardrails vs. prompt-only rules:** Deterministic checks in `src/lib/guardrails.ts` and `src/lib/commerce.ts` guarantee 0% violations even under prompt injection.

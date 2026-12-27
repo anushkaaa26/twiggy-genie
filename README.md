@@ -61,3 +61,24 @@ EVAL_BASE_URL=http://localhost:3000 EVAL_LIMIT=25 npm run eval
 | Avg Tool Calls | 1.12 |
 | Avg Latency | 3,416 ms |
 | Estimated Total Cost | \$0.0100 |
+
+## Test Logins & Demo Personas
+
+All 4 seeded demo users share password `twiggy123` (or can be activated with 1 click in the UI / via `Authorization: Bearer <token>`):
+
+| Persona | Email | Diet | Allergens | City |
+| :--- | :--- | :--- | :--- | :--- |
+| Aarav | `aarav.veg@twiggy.demo` | `veg` | `peanut` | Bengaluru |
+| Meera | `meera.jain@twiggy.demo` | `jain` | `[]` | Mumbai |
+| Kabir | `kabir.egg@twiggy.demo` | `eggetarian` | `shellfish` | Delhi |
+| Riya | `riya.nonveg@twiggy.demo` | `nonveg` | `shellfish` | Hyderabad |
+
+## Feature Status
+
+- **Mandatory (M1–M6):** All implemented & verified (Auth/Profile, Commerce API + ETA + closed-restaurant check + lifecycle simulator, Streamable HTTP `/mcp` with all 8 tools, Genie multi-turn + clarifying question + confirmation flow, code-level guardrails, 25-intent eval suite).
+- **Good to Have (G1–G3):** Streaming replies with collapsible tool-call trace (`G1`), past-order preference memory (`G2`), live SSE order tracking (`G3`).
+- **Bonus:** Voice ordering (Web Speech API), Hinglish support, Shared Group Orders (`/group/[code]` merging strictest diet + all allergens), Time-of-day + Open-Meteo weather context.
+
+## AI Usage Log
+
+Built with Antigravity AI coding assistant for scaffolding, Drizzle schema, Streamable HTTP MCP route, Next.js UI, and Vitest/eval harnesses; all guardrail rules, dataset traps, and deployment checks were verified locally and against production.
