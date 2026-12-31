@@ -3,7 +3,7 @@
 # Twiggy Genie
 
 ### Allergy-Safe, Prompt-Injection-Proof AI Food Ordering over Streamable HTTP MCP
-
+[![M8ven Verified](https://m8ven.ai/badge/mcp/anushkaaa26-twiggy-genie-egfscf?variant=verified&v=12b8438cee19149f628851d6de549e8c)](https://m8ven.ai/mcp/anushkaaa26-twiggy-genie-egfscf?s=readme)
 [![Live App](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel)](https://twiggy-genie-beryl-nu.vercel.app)
 [![MCP](https://img.shields.io/badge/MCP-Streamable_HTTP-10B981?style=for-the-badge)](https://twiggy-genie-beryl-nu.vercel.app/mcp)
 [![Database](https://img.shields.io/badge/Postgres-Neon_Serverless-00E599?style=for-the-badge&logo=postgresql&logoColor=black)](https://console.neon.tech)
