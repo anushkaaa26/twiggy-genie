@@ -159,5 +159,6 @@ npm run dev
 Built using the Antigravity AI coding assistant for Drizzle schema design, Streamable HTTP `/mcp` route implementation, Next.js UI/UX, Vitest guardrail tests, and the end-to-end eval harness. All dataset traps (`eggetarian`, city coordinate fallbacks, prompt injections), unit tests, eval runs, and live Vercel endpoints were verified directly.
 
 ---
+[![M8ven Verified](https://m8ven.ai/badge/mcp/anushkaaa26-twiggy-genie-egfscf?variant=verified&v=12b8438cee19149f628851d6de549e8c)](https://m8ven.ai/mcp/anushkaaa26-twiggy-genie-egfscf?s=readme)
 
 **Keywords & Topics:** `mcp`, `model-context-protocol`, `streamable-http`, `ai-agent`, `nextjs`, `neon-postgres`, `drizzle-orm`, `gemini`, `food-delivery`, `guardrails`, `prompt-injection-defense`, `evals`, `typescript`
